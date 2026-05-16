@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TryXeo // Asymmetric Internet Scanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="sidebar">
+            <div class="logo-area">
+                <span class="logo-title">TryXeo</span>
+                <span class="logo-sub">Asymmetric Scanner</span>
+            </div>
+            <button class="menu-btn active" onclick="resetToOnboarding()">+ NEW SCAN</button>
+            <button class="menu-btn">ACTIVE SCANS</button>
+            <button class="menu-btn">HISTORICAL TRENDS</button>
+            <button class="menu-btn">PERFORMANCE DASHBOARD</button>
+            <button class="menu-btn admin-btn">ADMIN PANEL (Secure Config)</button>
+        </div>
+
+        <div class="main-content">
+            <div class="top-bar">
+                <span class="engine-title">Asymmetric Internet Scanner</span>
+                <div class="top-bar-right">
+                    <span class="status-badge">STATUS: OPTIMAL</span>
+                    <div class="user-profile">
+                        <span class="user-name">Abu Baker</span>
+                        <span class="user-station">(Gojra Station)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="central-panel">
+                <div class="onboarding-card" id="onboardingScreen">
+                    <div class="card-header">
+                        <h2>Welcome, Abu Baker!</h2>
+                        <p class="subtitle">Initial Configuration Required.</p>
+                    </div>
+                    <div class="input-block">
+                        <label for="industryInput">Which INDUSTRY or MARKET are we optimizing today?</label>
+                        <input type="text" id="industryInput" placeholder="Enter your Industry (e.g., Heavy Logistics, e-commerce)...">
+                    </div>
+                    <div class="security-note">
+                        <div class="lock-icon">🔒</div>
+                        <p><strong>Note:</strong> For maximum security on private repositories, your PAID GEMINI API Key is securely loaded from environment variables (No Hardcoding). Only edit this via dashboard config to enable Live Scans.</p>
+                    </div>
+                    <button class="action-btn" onclick="startAsymmetricPipeline()">PROCEED TO OPERATIONAL SETUP</button>
+                </div>
+
+                <div class="console-card hidden" id="consoleScreen">
+                    <div class="console-header">
+                        <h3>Active Engine Scan: <span id="activeNicheTitle">None</span></h3>
+                        <button class="close-console-btn" onclick="resetToOnboarding()">× Close</button>
+                    </div>
+                    <div class="console-scroller" id="consoleScroller">
+                        </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-sidebar">
+            <div class="dropdown-container">
+                <div class="dropdown-header" onclick="toggleMyStuff()">
+                    <span class="header-icon">👤</span>
+                    <span class="header-text">MY STUFF</span>
+                    <span class="arrow-icon" id="stuffArrow">▲</span>
+                </div>
+                <div class="dropdown-content" id="myStuffContent">
+                    <a href="#" class="dropdown-item">PREMIUM REPORTS</a>
+                    <a href="#" class="dropdown-item">SAVED NICHES</a>
+                    <a href="#" class="dropdown-item">SYSTEM SETTINGS</a>
+                    <a href="#" class="dropdown-item">AUDIT LOG</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="app.js"></script>
+</html>
